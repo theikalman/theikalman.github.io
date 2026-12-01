@@ -292,6 +292,7 @@ it with production backups:
    stuck network socket while holding the lock, every future run is skipped
    silently, turning an overlap bug into a permanent outage. Pairing them bounds
    the blast radius:
+
    ```bash
    * * * * * timeout -k 10 55s flock -n /run/lock/publisher.lock /usr/local/bin/publisher
    ```
