@@ -70,7 +70,7 @@ sentence:
 Everything we usually take for granted in modern job runners is conspicuously
 absent from that contract. Cron does not know if your command finished, if it
 exited with an error, if the machine was powered off when the clock struck
-02:00, or if another copy is already running. Cron is purely a **trigger**,
+02:00, or if another copy is already running. Cron is purely a trigger,
 not an executor. The moment your process starts, you are completely on your
 own.
 
@@ -211,12 +211,12 @@ you actually scale it, deploy it, and keep it from corrupting state?
 ### Scaling up vs. scaling out
 
 If the file index grows and the executable needs more RAM or CPU to chew
-through it, **vertical scaling** is effortless. You resize the VM, and because
+through it, *vertical scaling* is effortless. You resize the VM, and because
 everything still runs on one box, cron doesn't care. You pay 24/7 for peak
 capacity that you might only use for twenty minutes a night, which isn't great
 for your cloud bill, but operationally it's friction-free.
 
-**Horizontal scaling** is where cron hits a brick wall. The golden rule of
+*Horizontal scaling* is where cron hits a brick wall. The golden rule of
 scaling any service horizontally is to keep workers stateless and coordinate
 shared work externally. Cron gives you neither. If my publisher tracks its
 index offset in memory, a restart wipes it out. If I put the same crontab on
@@ -334,7 +334,7 @@ around a binary starts feeling like you are reinventing an orchestration
 engine by hand, especially when a workflow spans multiple steps and needs to
 resume right from step 47 after a worker crash rather than starting over.
 
-In the next post, I'll explore the other end of the spectrum: **durable
-execution** engines like **Temporal** and **Netflix Conductor**, and how they
+In the next post, I'll explore the other end of the spectrum: durable
+execution engines like Temporal and Netflix Conductor, and how they
 rethink scheduled, multi-step workloads from the ground up.
 
