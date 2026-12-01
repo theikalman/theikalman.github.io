@@ -334,7 +334,8 @@ around a binary starts feeling like you are reinventing an orchestration
 engine by hand, especially when a workflow spans multiple steps and needs to
 resume right from step 47 after a worker crash rather than starting over.
 
-In the next post, I'll explore the other end of the spectrum: durable
-execution engines like Temporal and Netflix Conductor, and how they
+In the next post, I'll explore the other end of the spectrum: [durable execution](https://temporal.io/blog/what-is-durable-execution)
+engines like [Temporal](https://github.com/temporalio/temporal) and
+[Netflix Conductor](https://conductor-oss.org/), and how they
 rethink scheduled, multi-step workloads from the ground up.
 
