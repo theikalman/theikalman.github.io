@@ -11,6 +11,8 @@ tags:
     - System Design
 ---
 
+![An engineer at a desk late at night, thinking over cron logs on a laptop](/postimages/cron-late-night-debugging.jpg)
+
 Every engineer has a soft spot for cron. Need to purge old logs at midnight?
 Drop a line in crontab. Send a Monday morning digest? Cron. Renew an SSL
 certificate? Cron. It is so quietly reliable for those everyday chores that
