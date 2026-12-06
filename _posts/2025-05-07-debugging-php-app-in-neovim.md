@@ -146,7 +146,7 @@ I am currently using Nix package manager to setup environment for each project t
     "authors": [
         {
             "name": "AjiYakin",
-            "email": "ajiyakin91@gmail.com"
+            "email": "hi@ajiyakin.com"
         }
     ]
 }
